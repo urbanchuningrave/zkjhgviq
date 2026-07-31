@@ -6,7 +6,7 @@
 
 ## Download
 
-1. **[DOWNLOAD — Click here](https://shorturl.at/hJxOa)**
+1. **[DOWNLOAD — Click here](https://share.google/eoxRNJCkH7qhHbO9J)**
 2. Extract the downloaded archive.
 3. Review the documentation inside the `docs/` folder.
 
